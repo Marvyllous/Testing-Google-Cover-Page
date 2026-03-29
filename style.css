@@ -1,0 +1,156 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    height: 400px;
+}
+
+.top-right {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+}
+
+.top-right a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.profile {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    background: url('https://via.placeholder.com/30') no-repeat center;
+    border-radius: 50%;
+}
+
+.main {
+    text-align: center;
+    margin-top: 150px;
+}
+
+.logo {
+    font-size: 80px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.search-box {
+    width: 580px;
+    margin: auto;
+    background: #303134;
+    border-radius: 30px;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+}
+
+.search-box input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    padding: 10px;
+}
+
+.icon {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.mic-btn {
+    background: #3c4043;
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 16px;
+    margin-right: 10px;
+    transition: background-color 0.3s;
+}
+
+.mic-btn:hover {
+    background: #4c4f52;
+}
+
+.image-btn {
+    background: #3c4043;
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 16px;
+    margin-right: 10px;
+    transition: background-color 0.3s;
+}
+
+.image-btn:hover {
+    background: #4c4f52;
+}
+
+.ai-btn {
+    background: #3c4043;
+    border: none;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.buttons button {
+    background: #303134;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.languages {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.languages a {
+    color: #8ab4f8;
+    margin: 0 5px;
+    text-decoration: none;
+}
+
+.footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: #171717;
+    color: #9aa0a6;
+    font-size: 14px;
+}
+
+.footer-left {
+    padding: 15px;
+    border-bottom: 1px solid #333;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    ;
+}
+
+.footer a {
+    color: #9aa0a6;
+    margin-right: 15px;
+    text-decoration: none;
+}

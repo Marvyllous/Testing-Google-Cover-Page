@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Cover Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top-right">
+        <a href="mail.google.com/mail/u/0/">Gmail</a>
+        <a href="https://www.google.com/imghp?hl=en&ogbl">Images</a>
+        <div class="profile"></div>
+    </div>
+
+    <div class="main">
+        <h1 class="logo">Google</h1>
+
+        <div class="search-box">
+            <span class="icon">+</span>
+            <input type="text" id="searchInput" placeholder="Search Google or type a URL">
+            <button class="mic-btn" id="voiceBtn" title="Search by voice">🎤</button>
+            <button class="image-btn" id="imageBtn" title="Search by image">🖼️</button>
+            <input type="file" id="imageInput" accept="image/*" style="display: none;">
+            <button class="ai-btn">AI Mode</button>
+        </div>
+
+        <div class="buttons">
+            <button onclick="searchGoogle()">Google Search</button>
+            <button onclick="window.location.href='https://doodles.google'">I'm Feeling Lucky</button>
+        </div>
+
+        <p class="languages">
+            Google offered in:
+            <a href="https://www.google.com/setprefs?sig=0_hBBKcQY-1tQq51FMaNKeYjyJgts%3D&hl=ha&source=homepage&sa=X&ved=0ahUKEwia6cuF7LqTAxVcWEEAHTuFNfUQ2ZgBCCs">Hausa</a>
+            <a href="https://www.google.com/setprefs?sig=0_hBBKcQY-1tQq51FMaNKeYjyJgts%3D&hl=ig&source=homepage&sa=X&ved=0ahUKEwia6cuF7LqTAxVcWEEAHTuFNfUQ2ZgBCCw">Igbo</a>
+            <a href="https://www.google.com/setprefs?sig=0_hBBKcQY-1tQq51FMaNKeYjyJgts%3D&hl=yo&source=homepage&sa=X&ved=0ahUKEwia6cuF7LqTAxVcWEEAHTuFNfUQ2ZgBCC0">Èdè Yorùbá</a>
+            <a href="https://www.google.com/setprefs?sig=0_hBBKcQY-1tQq51FMaNKeYjyJgts%3D&hl=pcm&source=homepage&sa=X&ved=0ahUKEwia6cuF7LqTAxVcWEEAHTuFNfUQ2ZgBCC4">Nigerian Pidgin</a>
+        </p>
+    </div>
+
+    <div class="footer">
+        <div class="footer-left"><b>
+            Nigeria
+            </b>
+        </div>
+        <div class="footer-bottom">
+            <div><b>
+                <a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=webhp&cd=&cad=rja&uact=8&ved=0ahUKEwjunJWi2bqTAxV0YEEAHbofBUIQkNQCCC8&url=https%3A%2F%2Fabout.google%2F%3Futm_source%3Dgoogle-NG%26utm_medium%3Dreferral%26utm_campaign%3Dhp-footer%26fg%3D1&usg=AOvVaw0pWXO8SBD0FTvux1O2KYl-&opi=89978449">About</a>
+                <a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=webhp&cd=&cad=rja&uact=8&ved=0ahUKEwjunJWi2bqTAxV0YEEAHbofBUIQkdQCCDA&url=https%3A%2F%2Fwww.google.com%2Fintl%2Fen_ng%2Fads%2F%3Fsubid%3Dww-ww-et-g-awa-a-g_hpafoot1_1!o2%26utm_source%3Dgoogle.com%26utm_medium%3Dreferral%26utm_campaign%3Dgoogle_hpafooter%26fg%3D1&usg=AOvVaw1cGvEdrGBobkeaNX9K9o65&opi=89978449">Advertising</a>
+                <a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=webhp&cd=&cad=rja&uact=8&ved=0ahUKEwjunJWi2bqTAxV0YEEAHbofBUIQktQCCDE&url=https%3A%2F%2Fwww.google.com%2Fservices%2F%3Fsubid%3Dww-ww-et-g-awa-a-g_hpbfoot1_1!o2%26utm_source%3Dgoogle.com%26utm_medium%3Dreferral%26utm_campaign%3Dgoogle_hpbfooter%26fg%3D1&usg=AOvVaw2SJ4zwRVXKyZr53qG9dm4K&opi=89978449">Business</a>
+                <a href="https://google.com/search/howsearchworks/?fg=1">How Search works</a>
+                <a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=webhp&cd=&cad=rja&uact=8&ved=0ahUKEwjunJWi2bqTAxV0YEEAHbofBUIQiM8HCDI&url=https%3A%2F%2Fai.google%2Fsocietal-impact%2F%3Futm_source%3Dgooglehpfooter%26utm_medium%3Dhousepromos%26utm_campaign%3Dbottom-footer&usg=AOvVaw37GG525IqcqkgNigFwb4Zm&opi=89978449">Applying AI towards science and the environment</a>
+                </b>
+            </div>
+            <div><b>
+                <a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=webhp&cd=&cad=rja&uact=8&ved=0ahUKEwia6cuF7LqTAxVcWEEAHTuFNfUQ8awCCDM&url=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Den-NG%26fg%3D1&usg=AOvVaw0N1Zi2bCM41yPJwczZ5dFQ&opi=89978449">Privacy</a>
+                <a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=webhp&cd=&cad=rja&uact=8&ved=0ahUKEwia6cuF7LqTAxVcWEEAHTuFNfUQ8qwCCDQ&url=https%3A%2F%2Fpolicies.google.com%2Fterms%3Fhl%3Den-NG%26fg%3D1&usg=AOvVaw1zugHefvD7yNj6ufZwyE0U&opi=89978449">Terms</a>
+                <a href="https://www.google.com/">Settings</a>
+                </b>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
